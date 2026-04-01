@@ -1,16 +1,33 @@
-# personal_portfolio
+# Flutter Developer Portfolio App
 
-A new Flutter project.
+## Overview
+This is a Flutter-based mobile application showcasing my developer portfolio. The app includes sections for skills, projects, and contact information with a clean and responsive UI.
 
-## Getting Started
+## Design Decisions
+I used a minimal and modern UI with consistent spacing and a blue color theme to maintain a professional look. The layout is responsive for different screen sizes.
 
-This project is a starting point for a Flutter application.
+## Tech Stack
+- Flutter 3.x
+- Dart
+- Provider (State Management)
+- url_launcher
 
-A few resources to get you started if this is your first Flutter project:
+## State Management
+I used Provider because it is simple, scalable, and suitable for managing app-level state without adding unnecessary complexity.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## Build Command
+flutter build apk --release
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Features
+- Splash screen with animation
+- Home screen with profile and navigation
+- Skills grid with icons and levels
+- Projects list with GitHub links
+- Contact screen with clickable actions
+
+## Known Issues
+- No dark mode implemented
+- Static data (no API integration)
+
+## Screen Recording
+<https://drive.google.com/file/d/1sl4yxkEAkPa1ntxW9gJhPyWYNX97h0fe/view?usp=sharing>
